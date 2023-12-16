@@ -1,4 +1,4 @@
 # electric-summit
 
-Development progress: step 7 of 8.
+Development progress: step 8 of 8.
 Language: c.
